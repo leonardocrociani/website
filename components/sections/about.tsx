@@ -9,34 +9,10 @@ export const About = () => {
             <div className="flex justify-between gap-4 md:flex-row flex-col-reverse">
                 <div className="flex flex-col gap-4">
                     <div>
-                        I&apos;m a builder with a strong passion for creating impactful products.
-                        I&apos;m the creator of{" "}
-                        <Link
-                            target="_blank"
-                            href="https://appuntiexpress.com"
-                            className="text-blue-500 hover:text-blue-700"
-                        >
-                            appuntiexpress.com
-                        </Link>{" "}
-                        and{" "}
-                        <Link
-                            target="_blank"
-                            href="https://sbobinare.app"
-                            className="text-blue-500 hover:text-blue-700"
-                        >
-                            sbobinare.app
-                        </Link>. I&apos;m currently a Software Engineer at <Link target="_blank" href="https://bendingspoons.com" className="text-blue-500 hover:text-blue-700">Bending Spoons</Link>.
+                        I&apos;m a builder with a strong passion for creating impactful products. I&apos;m currently a Software Engineer at <Link target="_blank" href="https://bendingspoons.com" className="text-blue-500 hover:text-blue-700">Bending Spoons</Link>.
                     </div>
                     <div>
-                        I earned both my Bachelor&apos;s and Master&apos;s degrees at the University of Pisa, graduating <i>cum laude</i> (110/110 with honors) in Computer Science and Artificial Intelligence.
-                        You can read my Master&apos;s thesis here:{" "}
-                        <Link
-                            target="_blank"
-                            href="https://etd.adm.unipi.it/theses/available/etd-06252025-142712/unrestricted/Master_Thesis.pdf"
-                            className="text-blue-500 hover:text-blue-700"
-                        >
-                            Master Thesis
-                        </Link>.
+                        I earned both my Bachelor&apos;s and Master&apos;s degrees at the University of Pisa, graduating <i>cum laude</i> (110/110 with honors) in Computer Science and Artificial Intelligence. You can read my Master&apos;s thesis <Link target="_blank" href="https://etd.adm.unipi.it/theses/available/etd-06252025-142712/unrestricted/Master_Thesis.pdf" className="text-blue-500 hover:text-blue-700">here</Link>.
                     </div>
                 </div>
                 <div>
