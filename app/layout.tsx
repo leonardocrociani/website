@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     images: [
       {
-        url: "https://crociani.co/me.png",
+        url: "https://crociani.info/me.png",
         width: 400,
         height: 400,
         alt: "Leonardo Crociani's personal website",
