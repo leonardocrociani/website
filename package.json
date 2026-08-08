@@ -17,6 +17,7 @@
     "@uiw/react-md-editor": "^4.0.5",
     "@upstash/redis": "^1.34.6",
     "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.0.0",
     "approximate-number": "^2.1.1",
     "chalk": "^5.4.1",
     "class-variance-authority": "^0.7.1",
